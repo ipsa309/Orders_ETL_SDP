@@ -28,11 +28,6 @@
 # COMMAND ----------
 
 # MAGIC %sql
-# MAGIC select * from bronze_order
-
-# COMMAND ----------
-
-# MAGIC %sql
 # MAGIC select * from silver_product;
 
 # COMMAND ----------
